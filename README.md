@@ -1,0 +1,1 @@
+# Algorithmic Justice Resources\n\nAlgorithmic Justice Resources - Evidence-based systemic critique.\n\nKeywords: algorithm, justice\n\nView full investigation: https://ai-labor-truth.manus.space
